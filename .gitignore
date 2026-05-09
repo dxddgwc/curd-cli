@@ -1,0 +1,7 @@
+crud-cli
+.idea
+.vscode
+*.exe
+*.out
+.DS_Store
+.gocache
